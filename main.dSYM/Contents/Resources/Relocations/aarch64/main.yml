@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/joyboy/AOC-2026/DAY1/Advent-Of-Code-2026-Day-1/main'
+relocations:     []
+...
